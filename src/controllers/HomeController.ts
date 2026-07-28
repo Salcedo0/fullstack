@@ -1,0 +1,28 @@
+import type { Request, Response } from "express";
+
+export class HomeController {
+  public static index(req: Request, res: Response): void {
+    const viewData = {
+      title: "Home",
+    };
+
+    res.render("home/index", { viewData });
+  }
+
+  public static about(req: Request, res: Response): void {
+    const viewData = {
+      title: "About",
+    };
+
+    res.render("home/about", { viewData });
+  }
+
+  public static contact(req: Request, res: Response): void {
+    const viewData = {
+      title: "Contact",
+    };
+
+    res.render("home/contact", { viewData });
+  }
+}
+

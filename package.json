@@ -1,0 +1,39 @@
+{
+  "name": "tutorial-01-mpa-ssr-express",
+  "version": "1.0.0",
+  "description": "Aplicación MPA/SSR con Express, TypeScript, EJS y Tailwind CSS.",
+  "type": "module",
+  "main": "dist/Index.js",
+  "scripts": {
+    "dev": "tsx watch src/Index.ts",
+    "dev:css": "npx @tailwindcss/cli -i ./src/assets/css/input.css -o ./src/public/css/style.css --watch",
+    "build": "npm run build:css && tsc",
+    "build:css": "npx @tailwindcss/cli -i ./src/assets/css/input.css -o ./src/public/css/style.css --minify",
+    "start": "node dist/Index.js"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "ejs",
+    "tailwindcss",
+    "ssr",
+    "mpa"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.1.0",
+    "express-ejs-layouts": "^2.5.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "@types/express": "^5.0.3",
+    "@types/express-ejs-layouts": "^2.5.4",
+    "@types/node": "^24.7.2",
+    "autoprefixer": "^10.4.21",
+    "tailwindcss": "^4.1.14",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

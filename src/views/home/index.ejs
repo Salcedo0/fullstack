@@ -1,0 +1,57 @@
+<%- contentFor('content') %>
+<section class="overflow-hidden rounded-3xl bg-slate-950 text-white shadow-xl">
+  <div class="grid lg:grid-cols-[1.4fr_0.8fr]">
+    <div class="p-7 sm:p-10">
+      <p class="mb-4 text-sm font-bold uppercase tracking-[0.22em] text-cyan-400">
+        Tutorial 01
+      </p>
+      <h2 class="max-w-2xl text-3xl font-black leading-tight sm:text-5xl">
+        Tu primera aplicación multipágina con Express
+      </h2>
+      <p class="mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
+        Este dashboard se genera en el servidor con TypeScript, Express y EJS.
+        Cada opción del menú abre una ruta independiente que comparte el mismo layout.
+      </p>
+      <a
+        href="/about"
+        class="mt-7 inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 font-bold text-slate-950 transition hover:bg-cyan-300 focus:outline-none focus:ring-2 focus:ring-cyan-300 focus:ring-offset-2 focus:ring-offset-slate-950"
+      >
+        Explorar el proyecto
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="relative flex min-h-64 items-center justify-center overflow-hidden bg-cyan-400 p-8 text-slate-950">
+      <div class="absolute -right-16 -top-16 h-48 w-48 rounded-full border-[28px] border-white/30"></div>
+      <div class="absolute -bottom-12 -left-12 h-36 w-36 rounded-full bg-slate-950/10"></div>
+      <div class="relative text-center">
+        <i class="fa-solid fa-server text-7xl" aria-hidden="true"></i>
+        <p class="mt-4 text-lg font-black uppercase tracking-wider">Server-side rendered</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mt-7 grid gap-5 md:grid-cols-3" aria-label="Tecnologías principales">
+  <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+      <i class="fa-brands fa-node-js text-xl" aria-hidden="true"></i>
+    </div>
+    <h3 class="mt-5 text-lg font-bold text-slate-950">Node + Express</h3>
+    <p class="mt-2 leading-6 text-slate-600">El servidor recibe cada solicitud y selecciona la vista correspondiente.</p>
+  </article>
+  <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-blue-700">
+      <i class="fa-solid fa-code text-xl" aria-hidden="true"></i>
+    </div>
+    <h3 class="mt-5 text-lg font-bold text-slate-950">TypeScript</h3>
+    <p class="mt-2 leading-6 text-slate-600">Clases, rutas y controladores cuentan con tipado estático y módulos ESM.</p>
+  </article>
+  <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-violet-700">
+      <i class="fa-solid fa-palette text-xl" aria-hidden="true"></i>
+    </div>
+    <h3 class="mt-5 text-lg font-bold text-slate-950">EJS + Tailwind</h3>
+    <p class="mt-2 leading-6 text-slate-600">Las plantillas comparten un layout y se presentan con utilidades de Tailwind.</p>
+  </article>
+</section>
+

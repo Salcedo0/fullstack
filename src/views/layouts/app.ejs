@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Dashboard multipágina renderizado en el servidor con Express y EJS"
+    >
+    <title><%= viewData.title %> | Course Projects</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    >
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+    <aside
+      class="fixed inset-y-0 left-0 z-20 flex w-20 flex-col bg-slate-950 text-white shadow-xl sm:w-64"
+      aria-label="Navegación principal"
+    >
+      <div class="flex h-20 items-center justify-center border-b border-slate-800 px-4 sm:justify-start sm:px-7">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-cyan-400 text-slate-950">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+        </div>
+        <div class="ml-3 hidden sm:block">
+          <p class="text-sm font-bold tracking-wide">Course Projects</p>
+          <p class="text-xs text-slate-400">Express Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="flex-1 space-y-2 px-3 py-7">
+        <a
+          href="/"
+          class="flex items-center justify-center rounded-xl px-3 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-400 sm:justify-start <%= viewData.title === 'Home' ? 'bg-cyan-400 text-slate-950 hover:bg-cyan-300 hover:text-slate-950' : '' %>"
+        >
+          <i class="fa-solid fa-house w-6 text-center" aria-hidden="true"></i>
+          <span class="ml-3 hidden font-medium sm:inline">Home</span>
+        </a>
+        <a
+          href="/about"
+          class="flex items-center justify-center rounded-xl px-3 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-400 sm:justify-start <%= viewData.title === 'About' ? 'bg-cyan-400 text-slate-950 hover:bg-cyan-300 hover:text-slate-950' : '' %>"
+        >
+          <i class="fa-solid fa-circle-info w-6 text-center" aria-hidden="true"></i>
+          <span class="ml-3 hidden font-medium sm:inline">About</span>
+        </a>
+        <a
+          href="/contact"
+          class="flex items-center justify-center rounded-xl px-3 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-400 sm:justify-start <%= viewData.title === 'Contact' ? 'bg-cyan-400 text-slate-950 hover:bg-cyan-300 hover:text-slate-950' : '' %>"
+        >
+          <i class="fa-solid fa-envelope w-6 text-center" aria-hidden="true"></i>
+          <span class="ml-3 hidden font-medium sm:inline">Contact</span>
+        </a>
+      </nav>
+
+      <div class="border-t border-slate-800 p-4 sm:p-5">
+        <div class="flex items-center justify-center sm:justify-start">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-700 text-sm font-bold">
+            AU
+          </div>
+          <div class="ml-3 hidden min-w-0 sm:block">
+            <p class="truncate text-sm font-semibold">Admin User</p>
+            <p class="truncate text-xs text-slate-400">admin@example.com</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="min-h-screen pl-20 sm:pl-64">
+      <header class="sticky top-0 z-10 flex h-20 items-center justify-between border-b border-slate-200 bg-white/95 px-5 backdrop-blur sm:px-8">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyan-600">MPA / SSR</p>
+          <h1 class="text-xl font-bold text-slate-950 sm:text-2xl"><%= viewData.title %></h1>
+        </div>
+        <div class="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-slate-50 text-slate-600" title="Notificaciones">
+          <i class="fa-regular fa-bell" aria-hidden="true"></i>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-7xl p-5 sm:p-8">
+        <%- content %>
+      </main>
+    </div>
+  </body>
+</html>
+

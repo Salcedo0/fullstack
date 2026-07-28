@@ -1,0 +1,60 @@
+<%- contentFor('content') %>
+<section class="grid gap-7 lg:grid-cols-[0.9fr_1.1fr]">
+  <div class="rounded-3xl bg-cyan-400 p-7 text-slate-950 shadow-lg sm:p-9">
+    <p class="text-sm font-bold uppercase tracking-[0.22em]">About Page</p>
+    <h2 class="mt-4 text-3xl font-black leading-tight sm:text-4xl">
+      Una arquitectura pequeña que deja claro el recorrido de cada solicitud.
+    </h2>
+    <div class="mt-8 flex items-center gap-3 rounded-2xl bg-white/60 p-4">
+      <i class="fa-solid fa-route text-2xl" aria-hidden="true"></i>
+      <p class="font-bold">Ruta → Controlador → Vista → Layout</p>
+    </div>
+  </div>
+
+  <article class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
+    <p class="text-sm font-bold uppercase tracking-[0.22em] text-cyan-700">Sobre el proyecto</p>
+    <h2 class="mt-3 text-3xl font-black text-slate-950">MPA y renderizado en el servidor</h2>
+    <p class="mt-5 leading-7 text-slate-600">
+      Esta aplicación separa las responsabilidades en rutas, controladores y vistas.
+      Express procesa la URL solicitada, el controlador prepara los datos y EJS
+      produce el documento HTML que recibe el navegador.
+    </p>
+    <p class="mt-4 leading-7 text-slate-600">
+      El layout evita repetir la navegación y el encabezado. Home, About y Contact
+      aportan únicamente el contenido propio de cada página.
+    </p>
+  </article>
+</section>
+
+<section class="mt-7 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
+  <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+    <div>
+      <p class="text-sm font-bold uppercase tracking-[0.22em] text-cyan-700">Flujo SSR</p>
+      <h2 class="mt-2 text-2xl font-black text-slate-950">Cómo se construye una página</h2>
+    </div>
+    <span class="w-fit rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-600">Una respuesta HTML por ruta</span>
+  </div>
+  <div class="mt-7 grid gap-4 md:grid-cols-4">
+    <div class="rounded-2xl bg-slate-50 p-5">
+      <span class="text-xs font-black text-cyan-700">01</span>
+      <h3 class="mt-2 font-bold text-slate-950">Solicitud</h3>
+      <p class="mt-2 text-sm leading-6 text-slate-600">El navegador solicita una URL.</p>
+    </div>
+    <div class="rounded-2xl bg-slate-50 p-5">
+      <span class="text-xs font-black text-cyan-700">02</span>
+      <h3 class="mt-2 font-bold text-slate-950">Ruta</h3>
+      <p class="mt-2 text-sm leading-6 text-slate-600">Express encuentra el controlador.</p>
+    </div>
+    <div class="rounded-2xl bg-slate-50 p-5">
+      <span class="text-xs font-black text-cyan-700">03</span>
+      <h3 class="mt-2 font-bold text-slate-950">Render</h3>
+      <p class="mt-2 text-sm leading-6 text-slate-600">EJS combina datos, vista y layout.</p>
+    </div>
+    <div class="rounded-2xl bg-slate-950 p-5 text-white">
+      <span class="text-xs font-black text-cyan-400">04</span>
+      <h3 class="mt-2 font-bold">Respuesta</h3>
+      <p class="mt-2 text-sm leading-6 text-slate-300">El servidor entrega HTML completo.</p>
+    </div>
+  </div>
+</section>
+
